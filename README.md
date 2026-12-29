@@ -1,3 +1,8 @@
+> [!NOTE]
+> **Origin:** forked from [baharin/FlakiFailure](https://github.com/baharin/FlakiFailure) on December 28, 2026, at 20:18:47 EST (01:18:47 UTC on December 29), at commit [`117b55e`](https://github.com/baharin/FlakiFailure/commit/117b55e5bc82).
+>
+> **Paper:** Baharin A. Jodat, Khouloud Gaaloul, Mehrdad Sabetzadeh, Shiva Nejati. "Automated Test Validators for Flaky Cyber-Physical System Simulators: Approach and Evaluation". IEEE Transactions on Software Engineering (TSE) 52(7): 2076–2094, 2026.
+
 # Automated Test Validators for Flaky Cyber-Physical System Simulators: Approach and Evaluation
 
 In this article, We propose a data-driven approach to constructing test validators – sets of assertions, i.e., arithmetic
